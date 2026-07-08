@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RetailOS</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="bg-slate-100 font-[Inter]">
+
+    <!-- Application -->
+    <div class="flex h-screen">
+
+        <!-- Sidebar -->
+        <aside id="sidebar"
+            class="w-64 bg-white border-r border-slate-200 flex flex-col">
+
+            <!-- Logo -->
+            <div class="px-6 py-6 border-b border-slate-200">
+
+                <h1 class="text-2xl font-bold text-blue-600">
+                    RetailOS
+                </h1>
+
+                <p class="text-sm text-slate-500 mt-1">
+                    Smart Pharmacy Management
+                </p>
+
+            </div>
+
+            <!-- Navigation -->
+
+            <nav class="flex-1 px-4 py-6">
+
+                <ul class="space-y-2">
+
+                    <li>
+                        <a href="#"
+                            class="menu-item active-menu"
+                            data-page="dashboard">
+                            <i data-lucide="layout-dashboard"></i>
+                            Dashboard
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"
+                            class="menu-item"
+                            data-page="billing">
+                            <i data-lucide="receipt"></i>
+                            Billing
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"
+                            class="menu-item"
+                            data-page="products">
+                            <i data-lucide="package"></i>
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"
+                            class="menu-item"
+                            data-page="inventory">
+                            <i data-lucide="boxes"></i>
+                            Inventory
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"
+                            class="menu-item"
+                            data-page="purchases">
+                            <i data-lucide="truck"></i>
+                            Purchases
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"
+                            class="menu-item"
+                            data-page="customers">
+                            <i data-lucide="users"></i>
+                            Customers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"
+                            class="menu-item"
+                            data-page="hold-orders">
+                            <i data-lucide="archive"></i>
+                            Hold Orders
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"
+                            class="menu-item"
+                            data-page="reports">
+                            <i data-lucide="bar-chart-3"></i>
+                            Reports
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#"
+                            class="menu-item"
+                            data-page="settings">
+                            <i data-lucide="settings"></i>
+                            Settings
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </aside>
+
+        <!-- Main Area -->
+
+        <main class="flex-1 flex flex-col">
+
+            <!-- Header -->
+
+            <header
+                class="h-20 bg-white border-b border-slate-200 flex items-center justify-between px-8">
+
+                <!-- Search -->
+
+                <div class="w-96">
+
+                    <input
+                        type="text"
+                        placeholder="Search medicines, customers..."
+                        class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500">
+
+                </div>
+
+                <!-- Right -->
+
+                <div class="flex items-center gap-6">
+
+                    <button class="relative">
+
+                        <i data-lucide="bell"></i>
+
+                    </button>
+
+                    <div class="flex items-center gap-3">
+
+                        <div
+                            class="w-10 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center font-semibold">
+
+                            A
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-semibold">
+                                Abhishek
+                            </h3>
+
+                            <p class="text-sm text-slate-500">
+                                Owner
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- Content -->
+
+           <section
+    id="page-content"
+    class="flex-1 p-8">
+
+</section>
+
+        </main>
+
+    </div>
+
+    <!-- Custom JS -->
+    <script src="assets/js/router.js"></script>
+    <script src="assets/js/app.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
