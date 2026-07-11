@@ -17,6 +17,9 @@ async function loadPage(pageName) {
         const html = await response.text();
 
         container.innerHTML = html;
+        if (pageName === "billing") {
+    initializeBilling();
+}
 
         if (typeof lucide !== "undefined") {
             lucide.createIcons();
